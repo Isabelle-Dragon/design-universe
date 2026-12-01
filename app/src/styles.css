@@ -2,6 +2,7 @@
 @font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url('/fonts/Inter-500.woff2') format('woff2')}
 @font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url('/fonts/Inter-600.woff2') format('woff2')}
 @font-face{font-family:'Inter';font-weight:700;font-display:swap;src:url('/fonts/Inter-700.woff2') format('woff2')}
+@font-face{font-family:'Inter:Medium';font-style:normal;font-weight:500;font-display:swap;src:url('https://static.figma.com/font/Inter_1') format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-weight:400;font-display:swap;src:url('/fonts/JetBrainsMono-400.woff2') format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-weight:500;font-display:swap;src:url('/fonts/JetBrainsMono-500.woff2') format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-weight:600;font-display:swap;src:url('/fonts/JetBrainsMono-600.woff2') format('woff2')}
@@ -46,10 +47,16 @@ a { color: var(--coral-ink); }
 .topbar { display: flex; align-items: center; gap: 14px; padding: 10px 16px 10px 20px; border-bottom: 1px solid var(--hair); background: var(--surface); }
 .brand { display: flex; align-items: center; gap: 9px; font: 600 14.5px/1 var(--display); letter-spacing: -.015em; white-space: nowrap; }
 .brand-dot { width: 18px; height: 18px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.25); background: conic-gradient(from 200deg, var(--g0), var(--g1), var(--g2), var(--g0)); }
-.tabs, .seg { display: flex; gap: 2px; padding: 3px; background: var(--chip); border-radius: 999px; }
-.tabs button, .seg button { border: none; cursor: pointer; white-space: nowrap; font: 500 12px/1 var(--ui); padding: 7px 12px; border-radius: 999px; background: transparent; color: var(--ink-2); transition: background .2s, color .2s; }
-.tabs button[aria-pressed="true"], .seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(14,14,14,.08), 0 0 0 1px var(--hair); }
-.tabs button:hover:not([aria-pressed="true"]), .seg button:hover:not([aria-pressed="true"]) { color: var(--ink); }
+.tabs, .seg { display: flex; gap: 2px; padding: 3px; border-radius: 999px; }
+.tabs { background: #b85b5b; }
+.seg { background: var(--chip); }
+.tabs button, .seg button { border: none; cursor: pointer; white-space: nowrap; padding: 7px 12px; border-radius: 999px; background: transparent; transition: background .2s, color .2s; }
+.tabs button { color: #555; font: 500 12px/12px 'Inter:Medium', Inter, system-ui, sans-serif; }
+.seg button { color: var(--ink-2); font: 500 12px/1 var(--ui); }
+.tabs button[aria-pressed="true"] { background: #fff; color: #1c1c1c; box-shadow: 0 1px 2px rgba(14,14,14,.08), 0 0 0 1px rgba(28,28,28,.07); }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(14,14,14,.08), 0 0 0 1px var(--hair); }
+.tabs button:hover:not([aria-pressed="true"]) { color: #1c1c1c; }
+.seg button:hover:not([aria-pressed="true"]) { color: var(--ink); }
 .spacer { flex: 1; }
 .pill-btn { cursor: pointer; white-space: nowrap; font: 500 12px/1 var(--ui); padding: 8px 13px; border-radius: 999px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); transition: background .2s, color .2s, border-color .2s; }
 .pill-btn:hover { background: var(--chip); }
